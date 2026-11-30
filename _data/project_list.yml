@@ -4,7 +4,7 @@ types:
       description: "Solidworks. Ansys. MATLAB. Systems Engineering."
       projects:
         Airbrakes:
-          name: "Cornell Rocketry - Airbrakes [Ongoing]"
+          name: "Cornell Rocketry - Airbrakes"
           link: '/projects/project_airbrakes'
           description: 'Apogee Targeting System for High Powered Rocket'
           image: 'assets/favicon/android-chrome-192x192.png'
