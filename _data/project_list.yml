@@ -56,6 +56,10 @@ types:
 #            name: "AEP 1101 - Pulsed Nitrogen Laser"
 #            link: '/projects/TorqueRod'
 #            description: 'Pulse Generation Circuit. Thyatron. Optics Instrumentation'
+        EngineeringEthics:
+            name: "MAE 4300 - On Engineering Ethics"
+            link: '/projects/EngineeringEthics'
+            description: 'Essay on Engineering Ethics and the Role of Engineers in Society'
 #image: 'assets/favicon/android-chrome-192x192.png'
 
 select_projects: #appear on home page
