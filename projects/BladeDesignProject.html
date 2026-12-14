@@ -1,0 +1,68 @@
+---
+layout: default
+title: Project - Blade Turbine Design
+---
+
+<div class = "flex-container-column">
+
+  <h6>Interactive Model</h6>
+
+  <model-viewer
+    class = "model-viewer"
+    alt="Fully Assembled Airbrake System"
+    src="{{ 'assets\3DModels\Airbrakes\WindTurbine\blade.glb' | relative_url }}"
+    poster="{{ 'assets/favicon/android-chrome-512x512.png' | relative_url }}"
+    intensity="0"
+    camera-controls
+    touch-action="pan-y">
+  </model-viewer>
+
+  <h1>Small-Scale Wind Turbine Blade Design</h1>
+  <p class="lede">Parametric blade optimization, CAD development, and experimental performance evaluation for a small-scale horizontal-axis wind turbine.</p>
+  <div class="meta"><span><strong>Course:</strong> MAE 4272 · Lab 407</span><span><strong>Team:</strong> Group 1</span><span><strong>Tools:</strong> MATLAB · CAD · B5Z torque brake</span></div>
+
+  <section>
+    <h2>Project overview</h2>
+    <p>Our team designed and fabricated a small-scale wind turbine blade with the goal of maximizing mechanical power extraction across the expected wind-speed range. The design had to fit a standard 1-inch-radius hub, remain within a 6-inch blade-length limit, and keep free-running speed below 3,500 RPM while satisfying structural limits. The project combined aerodynamic modeling and geometry optimization with physical testing to evaluate how closely the fabricated turbine matched its predicted performance.</p>
+  </section>
+
+  <section>
+    <h2>Design process</h2>
+    <p>We used a MATLAB-based parametric model to investigate blade chord and pitch distributions. Chord was varied through an exponential decay parameter, while pitch was adjusted using a constant offset from the baseline distribution. We swept 15 candidate values for each parameter, rejected designs that violated operating or structural constraints, and selected the remaining design with the highest predicted power. The optimization used a NACA 4412 airfoil and a fixed 2 cm root chord to maintain hub clearance. The selected geometry used a chord decay parameter of 15.71 m<sup>−1</sup> and a pitch offset of 2.1°.</p>
+  </section>
+
+  <div class="figures" aria-label="Blade design figures">
+    <figure class="figure">
+      <img src="{{ 'assets/Images/Projects/Wind Turbine/optimizedbladegeometry.png' | relative_url}}" alt = optimized_chord_pitch_distribution.png>
+      <figcaption>Optimized radial chord and pitch distributions used to define the blade geometry.</figcaption>
+    </figure>
+  </div>
+
+  <section>
+    <h2>Testing and performance</h2>
+    <p>We evaluated the turbine in a controlled airflow at 4, 5, 6, and 8 m/s. A B5Z magnetic-particle torque brake applied known resisting torque to the shaft; at each load condition, steady-state rotational speed was recorded. Torque and rotational speed were combined using <em>P = τω</em> to construct power-versus-speed curves and identify peak measured power. The experimental curves were compared with MATLAB predictions to quantify the difference between idealized and fabricated-system performance.</p>
+  </section>
+
+  <div class="figures" aria-label="Blade design figures">
+    <figure class="figure">
+      <img src="{{ 'assets/Images/Projects/Wind Turbine/PerformanceCurves.png' | relative_url}}" alt = experimental_power_curves.png>
+      <figcaption>Predicted and measured power curves at 4, 5, 6, and 8 m/s. </br>
+         The separation illustrates the gap between modeled and measured performance.</figcaption>
+    </figure>
+  </div>
+
+  <div class="results" aria-label="Measured peak power results">
+    <div class="metric"><strong>0.074 W </strong><span>Measured peak at 4 m/s</span></div>
+    <div class="metric"><strong>0.487 W </strong><span>Measured peak at 6 m/s</span></div>
+    <div class="metric"><strong>2.046 W </strong><span>Measured peak at 8 m/s</span></div>
+  </div>
+  <p>Measured peak power increased with wind speed, reaching 2.046 W at 8 m/s. Relative to the theoretical peak, measured power was lower by 88.5%, 77.5%, and 60.1% at 4, 6, and 8 m/s, respectively. These results highlighted the importance of accounting for mechanical losses and refining the test setup and operating-point selection.</p>
+
+  <section>
+    <h2>My contribution</h2>
+    <p>My work focused on the turbine’s performance analysis and interpretation of the experimental results. I worked with the torque–speed measurements to evaluate mechanical power, examine the experimental power curves, and compare measured performance with the MATLAB model. This analysis helped identify where the physical system diverged from the idealized prediction and informed recommendations for future optimization, including improving the torque-brake setup and optimizing for operation below 2,000 RPM.</p>
+  </section>
+
+  <p class="note">Team project: Christina Ge, Langston Johnson, Pranav Shankar, and Logan Roberts. Update the contribution paragraph if you want to describe a different or more specific division of work.</p>
+
+  </div>
